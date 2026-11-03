@@ -1,0 +1,301 @@
+<!DOCTYPE html> <!-- tells the browser "this is a modern HTML page." Always the first line. -->
+
+<html lang="en"> <!-- tells readers page is in English -->
+<head>
+
+    <meta charset="UTF-8"> <!--  lets the page handle special characters -->
+    <title>Purdue ASUB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body> <!-- everything visible on the page goes here -->
+
+    <nav>
+        <div class="nav-inner">
+            <span class="nav-brand">Asian Student Union Board</span>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a> <!-- fix: was missing, so there was no way to reach the About page -->
+                <a href="#events">Events</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HOME ============ -->
+    <section id="home" class="active">
+        <div class="home-inner">
+
+            <!-- Top row: greeting text on the left, logo on the right -->
+            <div class="hero-top">
+                <div class="hero-text">
+                    <h1 id="greeting">Greetings!</h1>
+                    <p>Purdue's home for promoting unity &amp; ethnic diversity and spreading Asian Cultural Awareness.</p>
+                    <a href="#events" class="btn">See Events</a>
+                </div>
+
+                <div class="hero-logo">
+                    <img src="images/asub-logo.png" alt="ASUB logo">
+                </div>
+            </div>
+
+            <!-- Larger photo carousel, arrows floating on the edges -->
+            <div class="carousel">
+                <button class="carousel-btn" id="prevBtn" aria-label="Previous photo">&#10094;</button>
+                <img id="carouselImage" src="images/carousel/photo1.jpg" alt="ASUB event photo">
+                <button class="carousel-btn" id="nextBtn" aria-label="Next photo">&#10095;</button>
+            </div>
+
+            <div class="featured-events">
+                <h2>Featured Events</h2>
+
+                <div class="featured-grid">
+                    <div class="featured-card">
+                        <img src="images/featured/b2sb.jpg" alt="Back2School Bash event photo">
+                        <h3>Back2School Bash</h3>
+                        <p>DESCRIPTION HERE</p>
+                    </div>
+
+                    <div class="featured-card">
+                        <img src="images/featured/missasia.jpg" alt="Taste of Asia event photo">
+                        <h3>Taste of Asia</h3>
+                        <p>DESCRIPTION HERE</p>
+                    </div>
+
+                    <div class="featured-card">
+                        <img src="images/featured/missasia.jpg" alt="Back2School Bash event photo">
+                        <h3>Miss Asia </h3>
+                        <p>DESCRIPTION HERE</p>
+                    </div>
+
+                    <div class="featured-card">
+                        <img src="images/featured/inspirasian.jpg" alt="Inspirasian Gala event photo">
+                        <h3>Inspirasian Gala</h3>
+                        <p>DESCRIPTION HERE</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Join ASUB call-to-action -->
+            <div class="join-section">
+                <h2>Join ASUB</h2>
+                <p>Membership is free and open to everyone at Purdue. Fill out our quick interest form to .............................</p>
+                <a href="https://forms.gle/kUnAXjxssiVdLz2D7" target="_blank" class="btn">Join Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about"> <!-- fix: this whole section had gone missing -->
+        <div class="page-banner" style="background-image: url('images/carousel/photo1.jpg');">
+            <h1>About Us</h1>
+        </div>
+
+        <div class="section-inner">
+            <p>ASUB brings together students with roots across East, South, and Southeast Asia &mdash; and everyone curious to learn alongside us. We host cultural showcases, community socials, and service events that celebrate the diversity within Asian and Asian-American identities at Purdue.</p>
+
+            <div class="value-grid">
+                <div class="value-card">
+                    <h3>Representation</h3>
+                    <p>Every event is a chance to make sure Asian cultures are seen and celebrated accurately on campus.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Belonging</h3>
+                    <p>First-years to seniors, international students to third-generation Americans &mdash; there's a place here.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Bridge-building</h3>
+                    <p>We partner with cultural orgs and campus departments to open our events to all of Purdue.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EVENTS ============ -->
+    <section id="events">
+        <div class="page-banner" style="background-image: url('images/carousel/photo1.jpg');">
+            <h1>Upcoming Events</h1>
+        </div>
+
+        <div class="section-inner"> <!-- fix: this wrapper was missing, so the calendar had lost its centered width/padding -->
+            <p>Click any event below for details, or use the "+ Google Calendar" button to add our whole calendar to your own!</p>
+
+            <div class="calendar-wrapper">
+                <iframe
+                    src="https://calendar.google.com/calendar/embed?src=3cae875e92c2c87f480b50accfb541c78c2046547650d56839dc31a083b8ce94%40group.calendar.google.com&ctz=America%2FNew_York"
+                    style="border: 0"
+                    width="100%"
+                    height="600"
+                    frameborder="0"
+                    scrolling="no">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+        <div class="page-banner" style="background-image: url('images/carousel/photo1.jpg');">
+            <h1>Contact Us</h1>
+        </div>
+
+        <div class="section-inner">
+            <p>Email us at purdueasub@gmail.com or find us on Instagram
+                <a href="https://www.instagram.com/purdueasub/" target="_blank">@purdueasub</a>
+            </p>
+
+            <h2>Meet the Board</h2>
+            <div class="board-grid">
+
+                <!-- PRESIDENTS -->
+                <div class="board-card">
+                    <img src="images/board/IMG_7245.jpg" alt="Photo of Haruki Ohara, Co-President">
+                    <h3>Haruki Ohara</h3>
+                    <p class="role">Co-President</p>
+                    <a href="mailto:ohara25@purdue.edu">Email</a>
+
+                    <div class="mini-socials">
+                        <a href="https://instagram.com/haruki_ohara_" target="_blank" aria-label="Haruki's Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                                <circle cx="12" cy="12" r="4"></circle>
+                                <circle cx="17.5" cy="6.5" r="1"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="board-card">
+                    <img src="images/board/ethan.jpg" alt="Photo of Ethan Wu, Co-President">
+                    <h3>Ethan Wu</h3>
+                    <p class="role">Co-President</p>
+                    <a href="mailto:wu2584@purdue.edu">Email</a>
+                </div>
+
+                <div class="mini-socials">
+                    <a href="https://instagram.com/THEIR_HANDLE" target="_blank" aria-label="Haruki's Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="1"></circle>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- VP-Internal -->
+                <div class="board-card">
+                    <img src="images/board/IMG_7243.jpg" alt="Photo of Denise Monarca, VP-Internal">
+                    <h3>Denise Monarca</h3>
+                    <p class="role">VP-Internal</p>
+                    <a href="mailto:mmonarca@purdue.edu">Email</a>
+                </div>
+
+                <!-- VP-External -->
+                <div class="board-card">
+                    <img src="images/board/IMG_7302.jpg" alt="Photo of Krish Patel, VP-External">
+                    <h3>Krish Patel</h3>
+                    <p class="role">VP-External</p>
+                    <a href="mailto:pate2429@purdue.edu">Email</a>
+                </div>
+
+                <!-- SECRETARY -->
+                <div class="board-card">
+                    <img src="images/board/IMG_7244.jpg" alt="Photo of Maggie Chen, Secretary">
+                    <h3>Maggie Chen</h3>
+                    <p class="role">Secretary</p>
+                    <a href="mailto:chen4996@purdue.edu">Email</a>
+                </div>
+
+                <!-- TREASURER -->
+                <div class="board-card">
+                    <img src="images/board/IMG_7303.jpg" alt="Photo of Dave Ceniza, Treasurer">
+                    <h3>Dave Ceniza</h3>
+                    <p class="role">Treasurer</p>
+                    <a href="mailto:ohara25@purdue.edu">Email</a>
+                </div>
+
+                <!-- MULTIMEDIA -->
+                <div class="board-card">
+                    <img src="images/board/IMG_7301.jpg" alt="Photo of Tanisha Tonpe, Multimedia Chair">
+                    <h3>Tanisha Tonpe</h3>
+                    <p class="role">Multimedia Chair</p> <!-- fix: was duplicated as "Treasurer" -->
+                    <a href="mailto:ttonpe@purdue.edu">Email</a>
+                </div>
+
+                <!-- SENIOR ADVISORS -->
+                <div class="board-card">
+                    <img src="images/board/IMG_7297.jpg" alt="Photo of Aerrielle Condino, Senior Advisor">
+                    <h3>Aerrielle Condino</h3>
+                    <p class="role">Senior Advisor</p>
+                    <a href="mailto:ohara25@purdue.edu">Email</a>
+                </div>
+
+                <div class="board-card">
+                    <img src="images/board/IMG_7298.jpg" alt="Photo of Lauren Jai, Senior Advisor">
+                    <h3>Lauren Jai</h3>
+                    <p class="role">Senior Advisor</p>
+                    <a href="mailto:ljai@purdue.edu">Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Site footer: shows on every page since it's outside the section switching -->
+    <footer>
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <h3>ASUB</h3>
+                <p>Purdue University<br>
+                West Lafayette, IN 47907</p>
+                <p><a href="mailto:purdueasub@gmail.com">purdueasub@gmail.com</a></p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Follow</h4>
+                <div class="social-icons">
+                    <!-- Email -->
+                    <a href="mailto:purdueasub@gmail.com" class="social-btn" aria-label="Email us">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="M2 6l10 7 10-7"></path>
+                        </svg>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/purdueasub/" target="_blank" class="social-btn" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="1"></circle>
+                        </svg>
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/@asubpurdue" target="_blank" class="social-btn" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16.5 3c.3 1.9 1.6 3.4 3.5 3.7v2.6c-1.3 0-2.5-.4-3.5-1.1v6.4c0 3.1-2.5 5.4-5.4 5.4S5.7 17.7 5.7 14.6c0-3 2.4-5.4 5.4-5.4.3 0 .6 0 .9.1v2.7c-.3-.1-.6-.2-.9-.2-1.5 0-2.7 1.2-2.7 2.7s1.2 2.7 2.7 2.7 2.8-1.2 2.8-2.7V3h2.6z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
