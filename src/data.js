@@ -14,11 +14,11 @@ export const board = [
   { name: "Ethan Wu", role: "Co-President", group: "Presidents", image: "images/board/IMG_5659.JPG", email: "wu2584@purdue.edu" },
   { name: "Denise Monarca", role: "VP-Internal", group: "Executive board", image: "images/board/IMG_5699.JPG", email: "mmonarca@purdue.edu" },
   { name: "Krish Patel", role: "VP-External", group: "Executive board", image: "images/board/IMG_5672.JPG", email: "pate2429@purdue.edu" },
-  { name: "Maggie Chen", role: "Secretary", group: "Executive board", image: "images/board/IMG_5815.JPG", email: "chen4996@purdue.edu" },
+  { name: "Maggie Chen", role: "Secretary", group: "Executive board", image: "images/board/IMG_5778.JPG", email: "chen4996@purdue.edu" },
   { name: "Dave Ceniza", role: "Treasurer", group: "Executive board", image: "images/board/IMG_5722.JPG", email: "cenizad@purdue.edu" },
   { name: "Tanisha Tonpe", role: "Multimedia Chair", group: "Executive board", image: "images/board/IMG_5815.JPG", email: "ttonpe@purdue.edu" },
   { name: "Aerrielle Condino", role: "Senior Advisor", group: "Advisors", image: "images/board/IMG_7297.jpg", email: "condino@purdue.edu" },
-  { name: "Lauren Jai", role: "Senior Advisor", group: "Advisors", image: "images/board/IMG_5815.JPG", email: "ljai@purdue.edu" }
+  { name: "Lauren Jai", role: "Senior Advisor", group: "Advisors", image: "images/board/IMG_5752.JPG", email: "ljai@purdue.edu" }
 ];
 
 export const photos = [1, 2, 3, 4, 5].map(n => ({
